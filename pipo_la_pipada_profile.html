@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pipo La Pipada — Música & Videos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#ff5a5f;--muted:#9aa4b2}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Arial,sans-serif;margin:0;background:linear-gradient(180deg,#071023 0%, #0d1b2a 100%);color:#e6eef6;line-height:1.45}
+    .container{max-width:1100px;margin:36px auto;padding:24px}
+    header{display:flex;gap:20px;align-items:center}
+    .avatar{width:120px;height:120px;border-radius:20px;background:linear-gradient(135deg,#1f2937,#0b1220);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:28px;color:var(--accent);box-shadow:0 8px 30px rgba(0,0,0,.6)}
+    h1{font-size:28px;margin:0}
+    p.lead{color:var(--muted);margin:6px 0 0}
+    .grid{display:grid;grid-template-columns:1fr 360px;gap:22px;margin-top:22px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);border-radius:14px;padding:18px;box-shadow:0 6px 20px rgba(2,6,23,.6)}
+    .about small{display:block;color:var(--muted);margin-bottom:8px}
+    .tracks{display:grid;grid-template-columns:1fr;gap:12px}
+    .track{display:flex;gap:12px;align-items:center;padding:10px;border-radius:10px;background:rgba(255,255,255,0.01)}
+    .track img{width:72px;height:72px;border-radius:8px;object-fit:cover}
+    .track h4{margin:0 0 4px;font-size:15px}
+    .track p{margin:0;color:var(--muted);font-size:13px}
+    .btn{display:inline-block;padding:8px 12px;border-radius:10px;background:var(--accent);color:white;text-decoration:none;font-weight:600}
+    .videos{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+    iframe{width:100%;height:180px;border:0;border-radius:10px}
+    footer{margin-top:28px;color:var(--muted);font-size:13px;text-align:center}
+    @media (max-width:900px){.grid{grid-template-columns:1fr}.avatar{width:96px;height:96px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">P</div>
+      <div>
+        <h1>Pipo — "La Pipada"</h1>
+        <p class="lead">Artista urbano / Callejero — Buscando su música, videos y compartir todo en un solo lugar.</p>
+        <div style="margin-top:8px">
+          <a class="btn" href="#musica">Escuchar música</a>
+          <a class="btn" href="#videos" style="margin-left:8px;background:#1f7aeb">Ver videos</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main class="card">
+        <section class="about">
+          <small>Sobre Pipo</small>
+          <p>Pipo, conocido como "La Pipada", es un artista de San Luis. Lleva 5 años creando música y creciendo en la escena local. Actualmente no cuenta con una productora — todo su trabajo ha sido independiente, directo desde la calle y para la gente.</p>
+          <p>Esta página agrupa su música y videos para que los fans puedan encontrar todo en un solo lugar: reproducciones, playlist y enlaces a los videos oficiales.</p>
+        </section>
+
+        <hr style="margin:16px 0;border:none;border-top:1px solid rgba(255,255,255,0.04)">
+
+        <section id="musica">
+          <h3 style="margin-top:0">Música destacada</h3>
+          <p style="color:var(--muted);margin-top:6px">Reproduce los temas en YouTube o abre los enlaces para compartir.</p>
+
+          <div class="tracks" style="margin-top:12px">
+            <div class="track">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='72' height='72'><rect width='100%' height='100%' fill='%230b1220'/><text x='50%' y='55%' fill='%23ff5a5f' font-size='28' font-family='Arial' text-anchor='middle' dominant-baseline='middle'>P</text></svg>" alt="cover">
+              <div>
+                <h4>Single destacado</h4>
+                <p>Reproducir en YouTube</p>
+                <div style="margin-top:8px">
+                  <a class="btn" href="https://www.youtube.com/watch?v=9vLXPslN_e4" target="_blank" rel="noopener">Abrir en YouTube</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="track">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='72' height='72'><rect width='100%' height='100%' fill='%23121827'/><text x='50%' y='55%' fill='%23ffd6d6' font-size='14' font-family='Arial' text-anchor='middle' dominant-baseline='middle'>Playlist</text></svg>" alt="playlist">
+              <div>
+                <h4>Playlist oficial</h4>
+                <p>Lista de reproducción con varios temas y videos.</p>
+                <div style="margin-top:8px">
+                  <a class="btn" href="https://www.youtube.com/playlist?list=PLrpjUMQ1R7xBT7OyW8z4t3JqtHw9x6zmU" target="_blank" rel="noopener">Abrir playlist</a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div style="margin-top:18px">
+            <div style="border-radius:12px;overflow:hidden;box-shadow:0 8px 30px rgba(2,6,23,.6)">
+              <iframe src="https://www.youtube.com/embed/9vLXPslN_e4?list=PLrpjUMQ1R7xBT7OyW8z4t3JqtHw9x6zmU" title="Pipo - video" allowfullscreen loading="lazy"></iframe>
+            </div>
+          </div>
+        </section>
+
+        <hr style="margin:18px 0;border:none;border-top:1px solid rgba(255,255,255,0.04)">
+
+        <section id="contact">
+          <h3 style="margin-top:0">Contacto & Redes</h3>
+          <p style="color:var(--muted)">Si quieres ayudar, colaborar o contratar a Pipo, usa los enlaces de redes o escribe a:</p>
+          <p style="margin:8px 0">Email: <a href="mailto:elpipord64@gmail.com" style="color:#a7d3ff">elpipord64@gmail.com</a></p>
+          <p style="margin:8px 0">Instagram / TikTok / Facebook: <em>@pipolapipada</em> (reemplaza según corresponda)</p>
+        </section>
+      </main>
+
+      <aside class="card">
+        <h3 style="margin-top:0">Videos</h3>
+        <p style="color:var(--muted);margin-top:6px">Todos los videos oficiales y clips.</p>
+
+        <div id="videos" class="videos" style="margin-top:12px">
+          <div>
+            <iframe src="https://www.youtube.com/embed/9vLXPslN_e4" title="Pipo - Video 1" allowfullscreen loading="lazy"></iframe>
+            <p style="margin:8px 0 0;color:var(--muted);font-size:13px">Pipo — Video oficial</p>
+          </div>
+
+          <div>
+            <iframe src="https://www.youtube.com/embed/?list=PLrpjUMQ1R7xBT7OyW8z4t3JqtHw9x6zmU" title="Playlist" allowfullscreen loading="lazy"></iframe>
+            <p style="margin:8px 0 0;color:var(--muted);font-size:13px">Playlist completa</p>
+          </div>
+
+        </div>
+
+        <hr style="margin:14px 0;border:none;border-top:1px solid rgba(255,255,255,0.04)">
+        <h4 style="margin:0 0 8px">Biografía rápida</h4>
+        <p style="color:var(--muted);margin:0 0 10px">Pipo (La Pipada) — San Luis • 5 años en la música • Artista independiente.</p>
+        <a class="btn" href="#contact">Contacto</a>
+      </aside>
+    </div>
+
+    <footer>
+      © <span id="year"></span> Pipo — Página auto-generada. Pide cambios si quieres otro diseño o más contenido.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
